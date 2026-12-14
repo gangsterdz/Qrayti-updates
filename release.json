@@ -1,19 +1,19 @@
 {
   "schema": 1,
-  "versionName": "1.4.1",
-  "baseVersionCode": 1040100,
+  "versionName": "1.4.2",
+  "baseVersionCode": 1040200,
   "minSdk": 26,
-  "releasedAt": "2026-12-14T00:59:03Z",
-  "notes": "Qrayti 1.4.1 — Ghost buttons (Skip) no longer draw a pen line under the label when pressed; press feedback is the sink + haptic, and TV focus strengthens the dashed border instead.\n\nالإصدار 1.4.1 — إصلاح زر التخطي: لا يظهر خط تحت النص عند الضغط بعد الآن.",
+  "releasedAt": "2026-12-14T01:16:43Z",
+  "notes": "Qrayti 1.4.2 — Cleaner voice screens: the playback track waveform is removed, and the sound-receiving indicator is now light ink-soft bars like tap-to-speak, blooming from the centre as the child speaks.\n\nالإصدار 1.4.2 — شاشات صوتية أنظف: إزالة موجة التشغيل، ومؤشر استقبال الصوت أصبح أعمدة خفيفة بلون الحبر الناعم تتفتح من الوسط أثناء الكلام.",
   "autoInstall": true,
   "installDelayMinutes": 15,
   "blockedVersionCodes": [],
   "apks": {
     "universal": {
       "asset": "app-release.apk",
-      "versionCode": 1040100,
+      "versionCode": 1040200,
       "size": 50583787,
-      "sha256": "a7a1cb264c93c4a8a7e7eebf402cbb97374f975207d5cf6e799d18e496ecd625"
+      "sha256": "9e1ff6c91a210fe4e83926d36dd708a0a771dc93c3ca9d1affd145fef974ccd2"
     }
   }
 }
