@@ -1,19 +1,19 @@
 {
   "schema": 1,
-  "versionName": "1.4.16",
-  "baseVersionCode": 1041600,
+  "versionName": "1.4.17",
+  "baseVersionCode": 1041700,
   "minSdk": 26,
-  "releasedAt": "2026-12-14T18:55:55Z",
-  "notes": "Qrayti 1.4.16 — The voice button is now just a premium animated voice icon, exactly like the new mic button: no plate, clean speaker icon in a generous touch target, press dip-and-spring, gentle idle breathing, and three sound waves that bloom smoothly out of the cone while audio plays. The old paper voice plate is deleted from every game (Listen & Tap, Words You Hear, Phonetic, Fill in the Blank, Reorder — including the slow turtle variant).\n\nالإصدار 1.4.16 — زر الصوت أصبح أيقونة صوت متحركة فاخرة فقط، مثل زر الميكروفون الجديد تماماً: بدون لوحة، أيقونة سماعة نظيفة مع ثلاث موجات صوتية تنبض بسلاسة أثناء التشغيل، في كل الألعاب.",
+  "releasedAt": "2026-12-14T19:05:46Z",
+  "notes": "Qrayti 1.4.17 — Tap-to-select pictures no longer sit on heavy cards: the image shows directly on the paper, and a clean coloured pencil circle draws itself around it while you hold (same smooth 420ms timing as the button underline), stays while selected, erases on deselect, and turns green/red with the verdict. Applies to Listen & Tap, Words You Hear and Phonetic letters.\n\nالإصدار 1.4.17 — صور الاختيار باللمس تُعرض مباشرة على الورق بدون بطاقات ثقيلة، ودائرة قلم ملوّنة تُرسم بسلاسة أثناء الضغط المستمر وتبقى عند الاختيار وتتحول للأخضر أو الأحمر مع الحكم.",
   "autoInstall": true,
   "installDelayMinutes": 15,
   "blockedVersionCodes": [],
   "apks": {
     "universal": {
       "asset": "app-release.apk",
-      "versionCode": 1041600,
+      "versionCode": 1041700,
       "size": 50567399,
-      "sha256": "95b281805882715251175f7e14e9291ea5c20a3f74233fe077bf675f94aa5df4"
+      "sha256": "bb52d3bdba86c010bd63e64e2f105a1c233fadf899ae986e8f7c63e8b7b67ace"
     }
   }
 }
