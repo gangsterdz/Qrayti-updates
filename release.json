@@ -1,19 +1,19 @@
 {
   "schema": 1,
-  "versionName": "1.4.2",
-  "baseVersionCode": 1040200,
+  "versionName": "1.4.3",
+  "baseVersionCode": 1040300,
   "minSdk": 26,
-  "releasedAt": "2026-12-14T01:16:43Z",
-  "notes": "Qrayti 1.4.2 — Cleaner voice screens: the playback track waveform is removed, and the sound-receiving indicator is now light ink-soft bars like tap-to-speak, blooming from the centre as the child speaks.\n\nالإصدار 1.4.2 — شاشات صوتية أنظف: إزالة موجة التشغيل، ومؤشر استقبال الصوت أصبح أعمدة خفيفة بلون الحبر الناعم تتفتح من الوسط أثناء الكلام.",
+  "releasedAt": "2026-12-14T01:44:28Z",
+  "notes": "Qrayti 1.4.3 — All bottom buttons (Skip, Check, Continue, Next…) now share one height (52dp) and sit one standard inset (16dp) above the bottom screen edge instead of hugging it.\n\nالإصدار 1.4.3 — توحيد أزرار الأسفل: ارتفاع واحد (52dp) ومسافة موحدة (16dp) من حافة الشاشة السفلية بدل الالتصاق بها.",
   "autoInstall": true,
   "installDelayMinutes": 15,
   "blockedVersionCodes": [],
   "apks": {
     "universal": {
       "asset": "app-release.apk",
-      "versionCode": 1040200,
-      "size": 50583787,
-      "sha256": "9e1ff6c91a210fe4e83926d36dd708a0a771dc93c3ca9d1affd145fef974ccd2"
+      "versionCode": 1040300,
+      "size": 50583783,
+      "sha256": "e3d4afcb08b04b49fe59e1e5f4968e38af8a6474997d192eb4889b19104df32d"
     }
   }
 }
