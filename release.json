@@ -1,19 +1,19 @@
 {
   "schema": 1,
-  "versionName": "1.4.9",
-  "baseVersionCode": 1040900,
+  "versionName": "1.4.10",
+  "baseVersionCode": 1041000,
   "minSdk": 26,
-  "releasedAt": "2026-12-14T03:43:18Z",
-  "notes": "Qrayti 1.4.9 — Buttons rebuilt to the Looseleaf kit spec: ruled paper faces with margin line, exact stacked-sheet shadows, kit press physics (sink 3dp in 70ms, spring back over 420ms), draw-on underline, dashed focus ring. Ghost Skip matches the kit ghost (dashed 42% border, no rules).\n\nالإصدار 1.4.9 — أُعيد بناء الأزرار وفق مواصفات ملف Looseleaf الأصلي بدقة: وجوه ورقية مسطّرة مع خط الهامش، ظلال الأوراق المكدّسة، وفيزياء ضغط الملف ذاتها (غوص 3dp خلال 70ms وارتداد نابض خلال 420ms).",
+  "releasedAt": "2026-12-14T14:58:54Z",
+  "notes": "Qrayti 1.4.10 — Recording button polished in every state (resting, pressed, recording) with kit press physics — smooth sink without glyph distortion, eased pulse rings, dashed TV focus — and unified app-wide: the old duplicate looseleaf button is retired, consent dialog and onboarding now use the one kit button.\n\nالإصدار 1.4.10 — زر التسجيل مصقول في كل حالاته (سكون، ضغط، تسجيل) بفيزياء ضغط الملف ذاتها، وموحّد في التطبيق كاملاً: حوار الموافقة وزر البداية يستخدمون الآن نفس الزر الموحّد.",
   "autoInstall": true,
   "installDelayMinutes": 15,
   "blockedVersionCodes": [],
   "apks": {
     "universal": {
       "asset": "app-release.apk",
-      "versionCode": 1040900,
-      "size": 50583787,
-      "sha256": "97534ca7cc51ba79d91d6295c305a7b010b2e596fe8cf8de76a90d7530e71a5f"
+      "versionCode": 1041000,
+      "size": 50583783,
+      "sha256": "bbf467a284d5cabc5f371b51621324256bf2b3be23a8f5954e7a1afd1380ec4e"
     }
   }
 }
