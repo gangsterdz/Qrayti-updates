@@ -1,19 +1,19 @@
 {
   "schema": 1,
-  "versionName": "1.4.20",
-  "baseVersionCode": 1042000,
+  "versionName": "1.4.21",
+  "baseVersionCode": 1042100,
   "minSdk": 26,
-  "releasedAt": "2026-12-14T21:17:00Z",
-  "notes": "Qrayti 1.4.20 — Voice waves retimed to premium diffusion, based on research into top voice UIs: the shared voice clock slows from a 0.7s flicker to a calm ~2.4s cycle; speaker waves are born at the cone one after another and bloom outward sequentially with smooth attack/release envelopes (no pop-in, fully faded before the next); the mic recording rings slow to a gentle 2.1s diffusion with the same smooth envelope. Organized, flowing, calm — on both the voice icon and the mic icon.\n\nالإصدار 1.4.20 — إعادة توقيت موجات الصوت على نمط التطبيقات الرائدة: دورة هادئة ~2.4 ثانية بدل الوميض السريع، موجات تنشأ متتابعة من السماعة وتنتشر للخارج بسلاسة، وحلقات الميكروفون أبطأ وأكثر انتظاماً.",
+  "releasedAt": "2026-12-14T21:38:24Z",
+  "notes": "Qrayti 1.4.21 — The mic, speaker and turtle icons are reworked as one cohesive kit drawn from the Looseleaf kit's own symbols: stroke-only glyphs at one pen weight (2.3 units, round caps), shared whisper-thin ring container on both buttons, and identical idle breathing tempo. Research-based on Lucide/Material/SF icon construction (one grid, one weight, shared geometry). Premium wave diffusion timing from 1.4.20 is unchanged.\n\nالإصدار 1.4.21 — إعادة رسم أيقونات الميكروفون والسماعة والسلحفاة كمجموعة واحدة متماسكة من رموز ملف Looseleaf نفسه: خطوط رفيعة بوزن قلم موحّد، وحلقة موحّدة حول الزرين، وإيقاع تنفس متطابق.",
   "autoInstall": true,
   "installDelayMinutes": 15,
   "blockedVersionCodes": [],
   "apks": {
     "universal": {
       "asset": "app-release.apk",
-      "versionCode": 1042000,
+      "versionCode": 1042100,
       "size": 50567403,
-      "sha256": "411ccc9c6693f5ae39d7f53ad07057ba408cb7763f4f17edcc4b1f1e1ce08db5"
+      "sha256": "b818e630a4e82b0669cae189e8b99f5e8bd4697b5bfb391bd2544576e464c7a5"
     }
   }
 }
