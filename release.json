@@ -1,19 +1,19 @@
 {
   "schema": 1,
-  "versionName": "1.4.0",
-  "baseVersionCode": 1040000,
+  "versionName": "1.4.1",
+  "baseVersionCode": 1040100,
   "minSdk": 26,
-  "releasedAt": "2026-12-14T00:46:37Z",
-  "notes": "Qrayti 1.4.0 — Loose Leaf paper redesign (clean layered buttons, kit playback waveform with red playhead, XP / Streak / Time reward chips, kit bottom sheet), Android TV and projector mode (landscape, D-pad focus, classroom-large elements), and sage hills that no longer merge with the treehouse canopy.\n\nالإصدار 1.4.0 — إعادة تصميم بأسلوب الدفتر: أزرار نظيفة متعددة الطبقات، موجة صوتية بمؤشر أحمر، شرائح XP والسلسلة والوقت، ووضع التلفاز والبروجكتر بأزرار تحكم عن بعد وعناصر كبيرة للفصل الدراسي.",
+  "releasedAt": "2026-12-14T00:59:03Z",
+  "notes": "Qrayti 1.4.1 — Ghost buttons (Skip) no longer draw a pen line under the label when pressed; press feedback is the sink + haptic, and TV focus strengthens the dashed border instead.\n\nالإصدار 1.4.1 — إصلاح زر التخطي: لا يظهر خط تحت النص عند الضغط بعد الآن.",
   "autoInstall": true,
   "installDelayMinutes": 15,
   "blockedVersionCodes": [],
   "apks": {
     "universal": {
       "asset": "app-release.apk",
-      "versionCode": 1040000,
-      "size": 50583783,
-      "sha256": "9c37a02599d53f96fedf307ac0cf068bed2933a01cc938ea67899281eec4b780"
+      "versionCode": 1040100,
+      "size": 50583787,
+      "sha256": "a7a1cb264c93c4a8a7e7eebf402cbb97374f975207d5cf6e799d18e496ecd625"
     }
   }
 }
