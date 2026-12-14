@@ -1,19 +1,19 @@
 {
   "schema": 1,
-  "versionName": "1.4.15",
-  "baseVersionCode": 1041500,
+  "versionName": "1.4.16",
+  "baseVersionCode": 1041600,
   "minSdk": 26,
-  "releasedAt": "2026-12-14T18:41:39Z",
-  "notes": "Qrayti 1.4.15 — The notebook becomes a subtle background texture: warm almost-white paper, very faint lines, red margin only on occasional slips. Answers are solid white cards with subtle solid borders; audio controls are clean white bubbles. Words You Hear drops its static illustration and follows the Listen & Tap layout; Speak the Sentence drops its static coach for a clean sentence card. The big recording plate is replaced everywhere by one polished mic icon: gentle breathing at rest, press dip-and-spring, red pulse while recording.\n\nالإصدار 1.4.15 — الدفتر يصبح ملمساً خلفياً خفيفاً: ورق دافئ شبه أبيض وخطوط باهتة جداً، وبطاقات بيضاء صلبة بحدود هادئة، ومشغلات صوت فقاعية بيضاء نظيفة. إزالة الرسوم الثابتة من لعبتي «كلمات تسمعها» و«تحدث بالجملة»، واستبدال زر التسجيل الكبير بأيقونة ميكروفون نظيفة متحركة بسلاسة في كل التطبيق.",
+  "releasedAt": "2026-12-14T18:55:55Z",
+  "notes": "Qrayti 1.4.16 — The voice button is now just a premium animated voice icon, exactly like the new mic button: no plate, clean speaker icon in a generous touch target, press dip-and-spring, gentle idle breathing, and three sound waves that bloom smoothly out of the cone while audio plays. The old paper voice plate is deleted from every game (Listen & Tap, Words You Hear, Phonetic, Fill in the Blank, Reorder — including the slow turtle variant).\n\nالإصدار 1.4.16 — زر الصوت أصبح أيقونة صوت متحركة فاخرة فقط، مثل زر الميكروفون الجديد تماماً: بدون لوحة، أيقونة سماعة نظيفة مع ثلاث موجات صوتية تنبض بسلاسة أثناء التشغيل، في كل الألعاب.",
   "autoInstall": true,
   "installDelayMinutes": 15,
   "blockedVersionCodes": [],
   "apks": {
     "universal": {
       "asset": "app-release.apk",
-      "versionCode": 1041500,
+      "versionCode": 1041600,
       "size": 50567399,
-      "sha256": "400a3e41fad037b0d041817145f110ac1ce6622594234b728d2e35ccca4d3531"
+      "sha256": "95b281805882715251175f7e14e9291ea5c20a3f74233fe077bf675f94aa5df4"
     }
   }
 }
