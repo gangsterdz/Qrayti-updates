@@ -1,19 +1,19 @@
 {
   "schema": 1,
-  "versionName": "1.4.17",
-  "baseVersionCode": 1041700,
+  "versionName": "1.4.18",
+  "baseVersionCode": 1041800,
   "minSdk": 26,
-  "releasedAt": "2026-12-14T19:05:46Z",
-  "notes": "Qrayti 1.4.17 — Tap-to-select pictures no longer sit on heavy cards: the image shows directly on the paper, and a clean coloured pencil circle draws itself around it while you hold (same smooth 420ms timing as the button underline), stays while selected, erases on deselect, and turns green/red with the verdict. Applies to Listen & Tap, Words You Hear and Phonetic letters.\n\nالإصدار 1.4.17 — صور الاختيار باللمس تُعرض مباشرة على الورق بدون بطاقات ثقيلة، ودائرة قلم ملوّنة تُرسم بسلاسة أثناء الضغط المستمر وتبقى عند الاختيار وتتحول للأخضر أو الأحمر مع الحكم.",
+  "releasedAt": "2026-12-14T19:23:38Z",
+  "notes": "Qrayti 1.4.18 — Story telling (Read Together) highlights are accurate now: target words highlight as whole words only. Previously the wash used substring matching, so parts of longer words lit up (for example her inside mother). Plurals highlight the complete word, and multi-word targets span all their words. Story Time karaoke highlighting was audited and already sync-accurate.\n\nالإصدار 1.4.18 — إصلاح دقة التظليل في لعبة «اقرأ معاً»: الكلمات المستهدفة تُظلَّل كاملة فقط بعدما كانت أجزاء من كلمات أطول تُظلَّل خطأً (مثل her داخل mother)، مع تظليل الجمع كاملاً والتعابير متعددة الكلمات عبر كلماتها كلها.",
   "autoInstall": true,
   "installDelayMinutes": 15,
   "blockedVersionCodes": [],
   "apks": {
     "universal": {
       "asset": "app-release.apk",
-      "versionCode": 1041700,
+      "versionCode": 1041800,
       "size": 50567399,
-      "sha256": "bb52d3bdba86c010bd63e64e2f105a1c233fadf899ae986e8f7c63e8b7b67ace"
+      "sha256": "adb88055fb7aec6116a669d2d09c7e24d3929eaab9aaf572defd32dd39e6e7d1"
     }
   }
 }
