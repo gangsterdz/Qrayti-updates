@@ -1,19 +1,19 @@
 {
   "schema": 1,
-  "versionName": "1.4.6",
-  "baseVersionCode": 1040600,
+  "versionName": "1.4.7",
+  "baseVersionCode": 1040700,
   "minSdk": 26,
-  "releasedAt": "2026-12-14T03:02:45Z",
-  "notes": "Qrayti 1.4.6 — FillBlank (Tap what you hear), Reorder and Complete-the-chat now pin their bottom buttons to the same 16dp edge inset as every other game: their verdict sheets overlay with a measured reserve instead of stacking spacers.\n\nالإصدار 1.4.6 — أزرار الأسفل في ألعاب «Tap what you hear» والتكملة والمحادثة أصبحت على نفس المسافة الموحدة (16dp) من الحافة السفلية مثل باقي الألعاب تماماً.",
+  "releasedAt": "2026-12-14T03:13:42Z",
+  "notes": "Qrayti 1.4.7 — Reward stats go plate-free: XP, streak and time are now just icon + value, no card edges and no caption text. Cleaner, more premium reward screen.\n\nالإصدار 1.4.7 — بطاقات المكافآت بدون إطارات: أيقونة وقيمة فقط، بدون حواف أو نصوص، تصميم أنظف وأرقى.",
   "autoInstall": true,
   "installDelayMinutes": 15,
   "blockedVersionCodes": [],
   "apks": {
     "universal": {
       "asset": "app-release.apk",
-      "versionCode": 1040600,
+      "versionCode": 1040700,
       "size": 50583787,
-      "sha256": "de5703452a0eca4b63c88b9cc0c0af0bc70d5971e947087082990590e54adbee"
+      "sha256": "a01b3c2eae3c3b25d41e0f3457ebd713f6263fec8b84d9a1df29c0a158979bfe"
     }
   }
 }
