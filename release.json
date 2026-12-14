@@ -1,19 +1,19 @@
 {
   "schema": 1,
-  "versionName": "1.4.7",
-  "baseVersionCode": 1040700,
+  "versionName": "1.4.8",
+  "baseVersionCode": 1040800,
   "minSdk": 26,
-  "releasedAt": "2026-12-14T03:13:42Z",
-  "notes": "Qrayti 1.4.7 — Reward stats go plate-free: XP, streak and time are now just icon + value, no card edges and no caption text. Cleaner, more premium reward screen.\n\nالإصدار 1.4.7 — بطاقات المكافآت بدون إطارات: أيقونة وقيمة فقط، بدون حواف أو نصوص، تصميم أنظف وأرقى.",
+  "releasedAt": "2026-12-14T03:24:53Z",
+  "notes": "Qrayti 1.4.8 — Buttons return to the layered-paper look: grey/white stacked sheets, subtle ring, color only in the label. The hard colored spine from 1.4.4 is removed; heights and bottom insets unchanged.\n\nالإصدار 1.4.8 — عودة الأزرار إلى مظهر الأوراق المكدّسة الكلاسيكي: طبقات رمادية وبيضاء وحلقة خفيفة، واللون في النص فقط. أُزيل العمود الملوّن القاسي من إصدار 1.4.4.",
   "autoInstall": true,
   "installDelayMinutes": 15,
   "blockedVersionCodes": [],
   "apks": {
     "universal": {
       "asset": "app-release.apk",
-      "versionCode": 1040700,
+      "versionCode": 1040800,
       "size": 50583787,
-      "sha256": "a01b3c2eae3c3b25d41e0f3457ebd713f6263fec8b84d9a1df29c0a158979bfe"
+      "sha256": "4533f6acad503fd5424f9ee1ab96e0808827c7b2f98e286f63b49c0aa2f1d0e1"
     }
   }
 }
