@@ -1,19 +1,19 @@
 {
   "schema": 1,
-  "versionName": "1.4.5",
-  "baseVersionCode": 1040500,
+  "versionName": "1.4.6",
+  "baseVersionCode": 1040600,
   "minSdk": 26,
-  "releasedAt": "2026-12-14T02:19:14Z",
-  "notes": "Qrayti 1.4.5 — Cleaner, more premium surfaces: reward chips, buttons, cards and the voice plate lose their inner backgrounds (rules, washes, hatch, ghost discs). Blank paper inside; color lives only on edges, icons and labels.\n\nالإصدار 1.4.5 — أسطح أنظف وأرقى: إزالة الخلفيات الداخلية من بطاقات المكافآت والأزرار والبطاقات ولوحة الميكروفون. ورق أبيض نقي بالداخل، واللون على الحواف والأيقونات فقط.",
+  "releasedAt": "2026-12-14T03:02:45Z",
+  "notes": "Qrayti 1.4.6 — FillBlank (Tap what you hear), Reorder and Complete-the-chat now pin their bottom buttons to the same 16dp edge inset as every other game: their verdict sheets overlay with a measured reserve instead of stacking spacers.\n\nالإصدار 1.4.6 — أزرار الأسفل في ألعاب «Tap what you hear» والتكملة والمحادثة أصبحت على نفس المسافة الموحدة (16dp) من الحافة السفلية مثل باقي الألعاب تماماً.",
   "autoInstall": true,
   "installDelayMinutes": 15,
   "blockedVersionCodes": [],
   "apks": {
     "universal": {
       "asset": "app-release.apk",
-      "versionCode": 1040500,
+      "versionCode": 1040600,
       "size": 50583787,
-      "sha256": "3fff964151c61e038c860011cf1abcf86b7ddb2b0d51b2b0b63cf76728891619"
+      "sha256": "de5703452a0eca4b63c88b9cc0c0af0bc70d5971e947087082990590e54adbee"
     }
   }
 }
