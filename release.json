@@ -1,19 +1,19 @@
 {
   "schema": 1,
-  "versionName": "1.4.3",
-  "baseVersionCode": 1040300,
+  "versionName": "1.4.4",
+  "baseVersionCode": 1040400,
   "minSdk": 26,
-  "releasedAt": "2026-12-14T01:44:28Z",
-  "notes": "Qrayti 1.4.3 — All bottom buttons (Skip, Check, Continue, Next…) now share one height (52dp) and sit one standard inset (16dp) above the bottom screen edge instead of hugging it.\n\nالإصدار 1.4.3 — توحيد أزرار الأسفل: ارتفاع واحد (52dp) ومسافة موحدة (16dp) من حافة الشاشة السفلية بدل الالتصاق بها.",
+  "releasedAt": "2026-12-14T01:58:20Z",
+  "notes": "Qrayti 1.4.4 — Bottom buttons are far easier to spot: tinted paper faces with a pen-colored spine (green Check, ink Continue…) instead of white-on-white, and a stronger dashed border on Skip. Clean paper look preserved.\n\nالإصدار 1.4.4 — أزرار الأسفل أوضح بكثير: وجوه ورقية ملوّنة بلون القلم وعمود ملوّن أسفل الزر بدل الأبيض على الأبيض، وحدّ متقطع أقوى لزر التخطي.",
   "autoInstall": true,
   "installDelayMinutes": 15,
   "blockedVersionCodes": [],
   "apks": {
     "universal": {
       "asset": "app-release.apk",
-      "versionCode": 1040300,
+      "versionCode": 1040400,
       "size": 50583783,
-      "sha256": "e3d4afcb08b04b49fe59e1e5f4968e38af8a6474997d192eb4889b19104df32d"
+      "sha256": "688c65269141e970946d0a9a7b2a540286be68efc8de9d4a4bae34cd98b8193c"
     }
   }
 }
