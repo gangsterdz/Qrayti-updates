@@ -1,19 +1,19 @@
 {
   "schema": 1,
-  "versionName": "1.4.11",
-  "baseVersionCode": 1041100,
+  "versionName": "1.4.12",
+  "baseVersionCode": 1041200,
   "minSdk": 26,
-  "releasedAt": "2026-12-14T15:21:33Z",
-  "notes": "Qrayti 1.4.11 — All bottom buttons (Skip, Check, Continue, Next…) lifted a little higher above the bottom screen edge: the shared inset grows from 16dp to 24dp everywhere, uniformly.\n\nالإصدار 1.4.11 — رفع جميع أزرار الأسفل قليلاً عن حافة الشاشة: زيادة المسافة الموحدة من 16dp إلى 24dp في كل الألعاب.",
+  "releasedAt": "2026-12-14T15:37:33Z",
+  "notes": "Qrayti 1.4.12 — Pressed buttons no longer show a shadow line on their top outline. The paper stack is clipped below the face (like the kit's downward-only shadows), so pressing just compresses the stack cleanly.\n\nالإصدار 1.4.12 — إصلاح خط الظل الذي يظهر أعلى الأزرار عند الضغط: قصّ طبقات الورق أسفل الوجه كما في التصميم الأصلي.",
   "autoInstall": true,
   "installDelayMinutes": 15,
   "blockedVersionCodes": [],
   "apks": {
     "universal": {
       "asset": "app-release.apk",
-      "versionCode": 1041100,
+      "versionCode": 1041200,
       "size": 50583783,
-      "sha256": "4f18e9fe222aecb0bb6907ceda793f8aba5f5339eb700453d798115d0fa4cd9c"
+      "sha256": "53392c0f11b9aeebdb96084dd62a1022b5697886258d019d366097fc074464ba"
     }
   }
 }
