@@ -1,19 +1,19 @@
 {
   "schema": 1,
-  "versionName": "1.4.12",
-  "baseVersionCode": 1041200,
+  "versionName": "1.4.13",
+  "baseVersionCode": 1041300,
   "minSdk": 26,
-  "releasedAt": "2026-12-14T15:37:33Z",
-  "notes": "Qrayti 1.4.12 — Pressed buttons no longer show a shadow line on their top outline. The paper stack is clipped below the face (like the kit's downward-only shadows), so pressing just compresses the stack cleanly.\n\nالإصدار 1.4.12 — إصلاح خط الظل الذي يظهر أعلى الأزرار عند الضغط: قصّ طبقات الورق أسفل الوجه كما في التصميم الأصلي.",
+  "releasedAt": "2026-12-14T16:00:50Z",
+  "notes": "Qrayti 1.4.13 — Typography unified on the new voices everywhere: Caveat hand + Figtree print across all screens and canvas-drawn labels, weights normalized to real font files (no more synthetic smear), Caveat leading loosened so nothing clips.\n\nالإصدار 1.4.13 — توحيد الخطوط في كل التطبيق على الخطين الجديدين (Caveat بخط اليد وFigtree للطباعة)، مع تطبيع الأوزان وتباعد أسطر مريح حتى لا يُقصّ أي حرف.",
   "autoInstall": true,
   "installDelayMinutes": 15,
   "blockedVersionCodes": [],
   "apks": {
     "universal": {
       "asset": "app-release.apk",
-      "versionCode": 1041200,
+      "versionCode": 1041300,
       "size": 50583783,
-      "sha256": "53392c0f11b9aeebdb96084dd62a1022b5697886258d019d366097fc074464ba"
+      "sha256": "4132fcfbd984fde70126e5ed90244dd146ecb2d90d5eea7396dc22fd870cd1af"
     }
   }
 }
