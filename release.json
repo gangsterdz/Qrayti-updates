@@ -1,19 +1,19 @@
 {
   "schema": 1,
-  "versionName": "1.4.13",
-  "baseVersionCode": 1041300,
+  "versionName": "1.4.14",
+  "baseVersionCode": 1041400,
   "minSdk": 26,
-  "releasedAt": "2026-12-14T16:00:50Z",
-  "notes": "Qrayti 1.4.13 — Typography unified on the new voices everywhere: Caveat hand + Figtree print across all screens and canvas-drawn labels, weights normalized to real font files (no more synthetic smear), Caveat leading loosened so nothing clips.\n\nالإصدار 1.4.13 — توحيد الخطوط في كل التطبيق على الخطين الجديدين (Caveat بخط اليد وFigtree للطباعة)، مع تطبيع الأوزان وتباعد أسطر مريح حتى لا يُقصّ أي حرف.",
+  "releasedAt": "2026-12-14T16:38:51Z",
+  "notes": "Qrayti 1.4.14 — One bottom placement for every game. The shared inset rises to 28dp, FillBlank/Reorder go compact on short screens so their Check can never be squeezed to the edge, and the Words You Hear Check (which sat flush at 0dp) plus Read & Respond, RolePlay, Select the Picture, WordCards Skip and Memory all land on exactly the same standard.\n\nالإصدار 1.4.14 — توحيد موضع الزر السفلي في كل الألعاب على مسافة واحدة 28dp: إصلاح زر لعبة «كلمات تسمعها» الذي كان ملتصقاً بالحافة، وتوحيد بقية الألعاب على نفس المعيار.",
   "autoInstall": true,
   "installDelayMinutes": 15,
   "blockedVersionCodes": [],
   "apks": {
     "universal": {
       "asset": "app-release.apk",
-      "versionCode": 1041300,
+      "versionCode": 1041400,
       "size": 50583783,
-      "sha256": "4132fcfbd984fde70126e5ed90244dd146ecb2d90d5eea7396dc22fd870cd1af"
+      "sha256": "564a03605c4556c07e84f18b68e51e9a1af4b420b3297836619aef5367d62d24"
     }
   }
 }
