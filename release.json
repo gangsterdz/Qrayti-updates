@@ -1,19 +1,19 @@
 {
   "schema": 1,
-  "versionName": "1.4.19",
-  "baseVersionCode": 1041900,
+  "versionName": "1.4.20",
+  "baseVersionCode": 1042000,
   "minSdk": 26,
-  "releasedAt": "2026-12-14T20:57:37Z",
-  "notes": "Qrayti 1.4.19 — Voice controls polished simple and clean: the speaker is one solid cone with smooth blooming waves inside a single whisper-thin ring (no heavy yellow disc), and the mic is a clean solid capsule whose recording pulse is now thin elegant rings instead of a filled disc. Same smooth animations, far cleaner art that matches the app style.\n\nالإصدار 1.4.19 — تنقية أزرار الصوت: سماعة صلبة نظيفة مع موجات انسيابية داخل حلقة رفيعة هادئة بدون قرص أصفر ثقيل، وميكروفون بكبسولة نظيفة وحلقات نبض رفيعة أنيقة بدل القرص المملوء.",
+  "releasedAt": "2026-12-14T21:17:00Z",
+  "notes": "Qrayti 1.4.20 — Voice waves retimed to premium diffusion, based on research into top voice UIs: the shared voice clock slows from a 0.7s flicker to a calm ~2.4s cycle; speaker waves are born at the cone one after another and bloom outward sequentially with smooth attack/release envelopes (no pop-in, fully faded before the next); the mic recording rings slow to a gentle 2.1s diffusion with the same smooth envelope. Organized, flowing, calm — on both the voice icon and the mic icon.\n\nالإصدار 1.4.20 — إعادة توقيت موجات الصوت على نمط التطبيقات الرائدة: دورة هادئة ~2.4 ثانية بدل الوميض السريع، موجات تنشأ متتابعة من السماعة وتنتشر للخارج بسلاسة، وحلقات الميكروفون أبطأ وأكثر انتظاماً.",
   "autoInstall": true,
   "installDelayMinutes": 15,
   "blockedVersionCodes": [],
   "apks": {
     "universal": {
       "asset": "app-release.apk",
-      "versionCode": 1041900,
-      "size": 50567399,
-      "sha256": "977f7007f5d645fa65d8fe82c301bcf1a70ddd57128ca9ab59e328f8d7ea1fd4"
+      "versionCode": 1042000,
+      "size": 50567403,
+      "sha256": "411ccc9c6693f5ae39d7f53ad07057ba408cb7763f4f17edcc4b1f1e1ce08db5"
     }
   }
 }
