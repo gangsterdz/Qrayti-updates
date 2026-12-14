@@ -1,19 +1,19 @@
 {
   "schema": 1,
-  "versionName": "1.4.4",
-  "baseVersionCode": 1040400,
+  "versionName": "1.4.5",
+  "baseVersionCode": 1040500,
   "minSdk": 26,
-  "releasedAt": "2026-12-14T01:58:20Z",
-  "notes": "Qrayti 1.4.4 — Bottom buttons are far easier to spot: tinted paper faces with a pen-colored spine (green Check, ink Continue…) instead of white-on-white, and a stronger dashed border on Skip. Clean paper look preserved.\n\nالإصدار 1.4.4 — أزرار الأسفل أوضح بكثير: وجوه ورقية ملوّنة بلون القلم وعمود ملوّن أسفل الزر بدل الأبيض على الأبيض، وحدّ متقطع أقوى لزر التخطي.",
+  "releasedAt": "2026-12-14T02:19:14Z",
+  "notes": "Qrayti 1.4.5 — Cleaner, more premium surfaces: reward chips, buttons, cards and the voice plate lose their inner backgrounds (rules, washes, hatch, ghost discs). Blank paper inside; color lives only on edges, icons and labels.\n\nالإصدار 1.4.5 — أسطح أنظف وأرقى: إزالة الخلفيات الداخلية من بطاقات المكافآت والأزرار والبطاقات ولوحة الميكروفون. ورق أبيض نقي بالداخل، واللون على الحواف والأيقونات فقط.",
   "autoInstall": true,
   "installDelayMinutes": 15,
   "blockedVersionCodes": [],
   "apks": {
     "universal": {
       "asset": "app-release.apk",
-      "versionCode": 1040400,
-      "size": 50583783,
-      "sha256": "688c65269141e970946d0a9a7b2a540286be68efc8de9d4a4bae34cd98b8193c"
+      "versionCode": 1040500,
+      "size": 50583787,
+      "sha256": "3fff964151c61e038c860011cf1abcf86b7ddb2b0d51b2b0b63cf76728891619"
     }
   }
 }
