@@ -1,19 +1,19 @@
 {
   "schema": 1,
-  "versionName": "1.4.8",
-  "baseVersionCode": 1040800,
+  "versionName": "1.4.9",
+  "baseVersionCode": 1040900,
   "minSdk": 26,
-  "releasedAt": "2026-12-14T03:24:53Z",
-  "notes": "Qrayti 1.4.8 — Buttons return to the layered-paper look: grey/white stacked sheets, subtle ring, color only in the label. The hard colored spine from 1.4.4 is removed; heights and bottom insets unchanged.\n\nالإصدار 1.4.8 — عودة الأزرار إلى مظهر الأوراق المكدّسة الكلاسيكي: طبقات رمادية وبيضاء وحلقة خفيفة، واللون في النص فقط. أُزيل العمود الملوّن القاسي من إصدار 1.4.4.",
+  "releasedAt": "2026-12-14T03:43:18Z",
+  "notes": "Qrayti 1.4.9 — Buttons rebuilt to the Looseleaf kit spec: ruled paper faces with margin line, exact stacked-sheet shadows, kit press physics (sink 3dp in 70ms, spring back over 420ms), draw-on underline, dashed focus ring. Ghost Skip matches the kit ghost (dashed 42% border, no rules).\n\nالإصدار 1.4.9 — أُعيد بناء الأزرار وفق مواصفات ملف Looseleaf الأصلي بدقة: وجوه ورقية مسطّرة مع خط الهامش، ظلال الأوراق المكدّسة، وفيزياء ضغط الملف ذاتها (غوص 3dp خلال 70ms وارتداد نابض خلال 420ms).",
   "autoInstall": true,
   "installDelayMinutes": 15,
   "blockedVersionCodes": [],
   "apks": {
     "universal": {
       "asset": "app-release.apk",
-      "versionCode": 1040800,
+      "versionCode": 1040900,
       "size": 50583787,
-      "sha256": "4533f6acad503fd5424f9ee1ab96e0808827c7b2f98e286f63b49c0aa2f1d0e1"
+      "sha256": "97534ca7cc51ba79d91d6295c305a7b010b2e596fe8cf8de76a90d7530e71a5f"
     }
   }
 }
