@@ -1,19 +1,19 @@
 {
   "schema": 1,
-  "versionName": "1.4.10",
-  "baseVersionCode": 1041000,
+  "versionName": "1.4.11",
+  "baseVersionCode": 1041100,
   "minSdk": 26,
-  "releasedAt": "2026-12-14T14:58:54Z",
-  "notes": "Qrayti 1.4.10 — Recording button polished in every state (resting, pressed, recording) with kit press physics — smooth sink without glyph distortion, eased pulse rings, dashed TV focus — and unified app-wide: the old duplicate looseleaf button is retired, consent dialog and onboarding now use the one kit button.\n\nالإصدار 1.4.10 — زر التسجيل مصقول في كل حالاته (سكون، ضغط، تسجيل) بفيزياء ضغط الملف ذاتها، وموحّد في التطبيق كاملاً: حوار الموافقة وزر البداية يستخدمون الآن نفس الزر الموحّد.",
+  "releasedAt": "2026-12-14T15:21:33Z",
+  "notes": "Qrayti 1.4.11 — All bottom buttons (Skip, Check, Continue, Next…) lifted a little higher above the bottom screen edge: the shared inset grows from 16dp to 24dp everywhere, uniformly.\n\nالإصدار 1.4.11 — رفع جميع أزرار الأسفل قليلاً عن حافة الشاشة: زيادة المسافة الموحدة من 16dp إلى 24dp في كل الألعاب.",
   "autoInstall": true,
   "installDelayMinutes": 15,
   "blockedVersionCodes": [],
   "apks": {
     "universal": {
       "asset": "app-release.apk",
-      "versionCode": 1041000,
+      "versionCode": 1041100,
       "size": 50583783,
-      "sha256": "bbf467a284d5cabc5f371b51621324256bf2b3be23a8f5954e7a1afd1380ec4e"
+      "sha256": "4f18e9fe222aecb0bb6907ceda793f8aba5f5339eb700453d798115d0fa4cd9c"
     }
   }
 }
