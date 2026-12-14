@@ -1,19 +1,19 @@
 {
   "schema": 1,
-  "versionName": "1.4.21",
-  "baseVersionCode": 1042100,
+  "versionName": "1.4.22",
+  "baseVersionCode": 1042200,
   "minSdk": 26,
-  "releasedAt": "2026-12-14T21:38:24Z",
-  "notes": "Qrayti 1.4.21 — The mic, speaker and turtle icons are reworked as one cohesive kit drawn from the Looseleaf kit's own symbols: stroke-only glyphs at one pen weight (2.3 units, round caps), shared whisper-thin ring container on both buttons, and identical idle breathing tempo. Research-based on Lucide/Material/SF icon construction (one grid, one weight, shared geometry). Premium wave diffusion timing from 1.4.20 is unchanged.\n\nالإصدار 1.4.21 — إعادة رسم أيقونات الميكروفون والسماعة والسلحفاة كمجموعة واحدة متماسكة من رموز ملف Looseleaf نفسه: خطوط رفيعة بوزن قلم موحّد، وحلقة موحّدة حول الزرين، وإيقاع تنفس متطابق.",
+  "releasedAt": "2026-12-14T21:52:05Z",
+  "notes": "Qrayti 1.4.22 — Mic and voice icons stand alone now: the circle around each button is cancelled and both glyphs are larger. Research-based ring tuning: recording rings are born wide of the mic outline with clear space (never overlapping the strokes), swelling out ease-out while their opacity decays smoothly with distance — no pop-in, fully faded before the edge. The voice button shows the clean cone alone at idle (waves appear only while playing), like premium play buttons.\n\nالإصدار 1.4.22 — أيقونتا الميكروفون والصوت بدون حلقة حولهما وبمقاس أكبر، وحلقات التسجيل تبدأ واسعة بعيدة عن مخطط الأيقونة مع تدرّج شفافية انسيابي، وموجات الصوت تظهر أثناء التشغيل فقط.",
   "autoInstall": true,
   "installDelayMinutes": 15,
   "blockedVersionCodes": [],
   "apks": {
     "universal": {
       "asset": "app-release.apk",
-      "versionCode": 1042100,
-      "size": 50567403,
-      "sha256": "b818e630a4e82b0669cae189e8b99f5e8bd4697b5bfb391bd2544576e464c7a5"
+      "versionCode": 1042200,
+      "size": 50567399,
+      "sha256": "e5c8902b8906097e07a223104b3324d4878c4f781d753c19ddbc3576463c1822"
     }
   }
 }
