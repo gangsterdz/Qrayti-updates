@@ -1,19 +1,19 @@
 {
   "schema": 1,
-  "versionName": "1.4.22",
-  "baseVersionCode": 1042200,
-  "minSdk": 26,
-  "releasedAt": "2026-12-14T21:52:05Z",
-  "notes": "Qrayti 1.4.22 — Mic and voice icons stand alone now: the circle around each button is cancelled and both glyphs are larger. Research-based ring tuning: recording rings are born wide of the mic outline with clear space (never overlapping the strokes), swelling out ease-out while their opacity decays smoothly with distance — no pop-in, fully faded before the edge. The voice button shows the clean cone alone at idle (waves appear only while playing), like premium play buttons.\n\nالإصدار 1.4.22 — أيقونتا الميكروفون والصوت بدون حلقة حولهما وبمقاس أكبر، وحلقات التسجيل تبدأ واسعة بعيدة عن مخطط الأيقونة مع تدرّج شفافية انسيابي، وموجات الصوت تظهر أثناء التشغيل فقط.",
+  "versionName": "1.4.23",
+  "baseVersionCode": 1042300,
+  "minSdk": 24,
+  "releasedAt": "2026-12-16T03:44:16Z",
+  "notes": "Qrayti 1.4.23 - TV & projector ready: full landscape layouts with no wasted space (adaptive content width, two-pane WordCard, bigger stages and boards), readable at distance, D-pad focus rings on every tile, and Android TV 7+ support (minSdk 24, touchscreen optional). New Loose-Leaf 3PS vector art for all 60 vocabulary cards across Units 1-6, rendered clean. New warm-instrument SFX set (soft marimba tones, gentler levels). Tap-picture games restored: speaker under the top bar, full-size sticky notes. Roadmap torn edges re-roll fresh on every entry.",
   "autoInstall": true,
   "installDelayMinutes": 15,
   "blockedVersionCodes": [],
   "apks": {
     "universal": {
       "asset": "app-release.apk",
-      "versionCode": 1042200,
-      "size": 50567399,
-      "sha256": "e5c8902b8906097e07a223104b3324d4878c4f781d753c19ddbc3576463c1822"
+      "versionCode": 1042300,
+      "size": 51343119,
+      "sha256": "3a44a9bc3e2a26cea2f052d8e397d9a481c5041473d0bb610c361bf4c6355846"
     }
   }
 }
